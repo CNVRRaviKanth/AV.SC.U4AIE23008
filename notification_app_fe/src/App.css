@@ -1,0 +1,10 @@
+.container { max-width: 600px; margin: auto; padding: 20px; font-family: sans-serif; }
+.card { border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 8px; cursor: pointer; position: relative; transition: 0.2s; }
+.unread { border-left: 5px solid #007bff; background: #fff; }
+.read { background: #f9f9f9; opacity: 0.6; }
+.card-header { display: flex; justify-content: space-between; margin-bottom: 10px; }
+.badge { font-size: 0.7rem; font-weight: bold; padding: 3px 7px; border-radius: 4px; text-transform: uppercase; }
+.placement { background: #d4edda; color: #155724; }
+.result { background: #cce5ff; color: #004085; }
+.event { background: #fff3cd; color: #856404; }
+.new-label { color: #007bff; font-weight: bold; font-size: 0.8rem; }
